@@ -1,0 +1,22 @@
+[
+  {
+    "file": "kandinsky-several-circles.jpg",
+    "title": "Several Circles",
+    "artist": "Wassily Kandinsky",
+    "year": 1926,
+    "source": "https://commons.wikimedia.org/wiki/File:Vassily_Kandinsky,_1926_-_Several_Circles,_Gugg_0910_25.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "processing": "1280px Wikimedia thumbnail; center-cropped and resized to 1024x1024 JPEG quality 2."
+  },
+  {
+    "file": "malevich-white-on-white.jpg",
+    "title": "Suprematist Composition: White on White",
+    "artist": "Kazimir Malevich",
+    "year": 1918,
+    "source": "https://commons.wikimedia.org/wiki/File:Kazimir_Malevich_-_%27Suprematist_Composition-_White_on_White%27,_oil_on_canvas,_1918,_Museum_of_Modern_Art.jpg",
+    "license": "Public Domain Mark 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "processing": "1280px Wikimedia thumbnail; center-cropped and resized to 1024x1024 JPEG quality 2."
+  }
+]

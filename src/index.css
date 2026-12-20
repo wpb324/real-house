@@ -1,0 +1,329 @@
+@import 'tailwindcss';
+
+/* 站点外观变量：Nudge 只改这里，业务样式一律通过 @theme 引用 */
+:root {
+  color-scheme: dark;
+  --site-bg: #0d0f12;
+  --site-fg: #e7e9ea;
+  --site-accent: #86cfe8;
+  --site-on-accent: #e7e9ea;
+  --site-surface: #0d0f12;
+  --site-muted: #a8b0b8;
+  --site-border: rgba(255, 255, 255, 0.1);
+  --site-font: 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --site-radius: 14px;
+  --site-space: 1;
+  --site-type: 1;
+  --site-motion: 1;
+}
+
+@theme {
+  /* 字号：4 档，替换原先 8 档里 46 处 10px */
+  --text-micro: calc(0.6875rem * var(--site-type)); /* 11px */
+  --text-micro--line-height: 1.45;
+  --text-label: calc(0.75rem * var(--site-type)); /* 12px */
+  --text-label--line-height: 1.35;
+  --text-body: calc(0.8125rem * var(--site-type)); /* 13px */
+  --text-body--line-height: 1.45;
+  --text-title: calc(0.9375rem * var(--site-type)); /* 15px */
+  --text-title--line-height: 1.25;
+
+  /* 灰阶按面板实底色反算，最低一档仍有 4.7:1 */
+  --color-ink: var(--site-fg);
+  --color-muted: var(--site-muted);
+  --color-faint: color-mix(in srgb, var(--site-fg) 60%, var(--site-bg));
+  --color-hint: color-mix(in srgb, var(--site-fg) 52%, var(--site-bg));
+
+  --color-accent: var(--site-accent);
+  --color-accent-strong: color-mix(in oklab, var(--site-accent) 52%, var(--site-bg));
+  --color-on-accent: var(--site-on-accent);
+  --color-danger: #f0a08c;
+
+  /* 面板是半透明底，白色叠加统一改走前景色 */
+  --color-white: var(--site-fg);
+  --color-black: var(--site-bg);
+  --color-panel: color-mix(in srgb, var(--site-surface) 72%, transparent);
+  --color-line: var(--site-border);
+  --color-hairline: color-mix(in srgb, var(--site-fg) 6%, transparent);
+
+  --spacing: calc(0.25rem * var(--site-space));
+  --spacing-panel: calc(18rem * var(--site-space)); /* 两栏等宽 288px */
+  --spacing-rail: calc(3.25rem * var(--site-space)); /* 图标栏 52px */
+
+  --radius-panel: var(--site-radius);
+  --radius-md: calc(var(--site-radius) * 0.71); /* 10px */
+  --radius-lg: calc(var(--site-radius) * 0.57); /* 8px */
+  --radius-xl: calc(var(--site-radius) * 0.86); /* 12px */
+
+  --breakpoint-drawer: 780px;
+  --breakpoint-rail: 1180px;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--site-font);
+  color-scheme: dark;
+  background: var(--site-bg);
+  color: var(--color-ink);
+  overscroll-behavior: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 刘海与 home indicator：底部留更多，拇指先够得着 */
+/* 发布后右下角有平台水印胶囊，底部再留一段净空，别压住标签栏和面板最后一行 */
+.shell {
+  padding: max(0.5rem, env(safe-area-inset-top)) max(0.5rem, env(safe-area-inset-right))
+    calc(max(0.75rem, env(safe-area-inset-bottom)) + 2.5rem)
+    max(0.5rem, env(safe-area-inset-left));
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+.panel {
+  background: var(--color-panel);
+  backdrop-filter: blur(16px) saturate(1.1);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-panel);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--site-fg) 5%, transparent),
+    0 8px 24px -12px color-mix(in srgb, var(--site-bg) 70%, transparent);
+}
+
+/* 中间画布是透明的，用柔和自然日景天空与浅暖地平线打底，随风格预设自动切换氛围 */
+.stage {
+  background:
+    radial-gradient(circle at 18% 8%, color-mix(in srgb, var(--stage-sky, #edf0ed) 96%, white), transparent 52%),
+    radial-gradient(circle at 84% 88%, color-mix(in srgb, var(--stage-lit) 32%, #e8e2d6), transparent 55%),
+    linear-gradient(
+      172deg,
+      color-mix(in srgb, var(--stage-sky, #edf0ed) 92%, white) 0%,
+      color-mix(in srgb, var(--stage-sky, #edf0ed) 78%, #ddd6ca) 52%,
+      color-mix(in srgb, var(--stage-lit) 26%, #cfc7ba) 100%
+    );
+}
+
+.stage-shade,
+.stage-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.stage-shade {
+  background:
+    linear-gradient(90deg, rgba(18, 16, 14, 0.14), transparent 22%, transparent 78%, rgba(18, 16, 14, 0.12)),
+    linear-gradient(0deg, rgba(18, 16, 14, 0.16), transparent 18%, transparent 82%, rgba(18, 16, 14, 0.08));
+}
+
+.stage-grain {
+  opacity: 0.09;
+  mix-blend-mode: soft-light;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+}
+
+.chip {
+  border-radius: var(--radius-lg);
+  background: color-mix(in srgb, var(--site-fg) 5%, transparent);
+  transition:
+    background-color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1),
+    color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1),
+    border-color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.chip:hover {
+  background: color-mix(in srgb, var(--site-fg) 10%, transparent);
+}
+.chip-on {
+  background: var(--color-accent-strong);
+  color: var(--color-on-accent);
+}
+
+.card {
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--site-fg) 4%, transparent);
+  transition:
+    background-color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1),
+    border-color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.card:hover {
+  background: color-mix(in srgb, var(--site-fg) 8%, transparent);
+  border-color: color-mix(in srgb, var(--site-fg) 20%, transparent);
+}
+.card-on {
+  background: color-mix(in srgb, var(--site-accent) 13%, transparent);
+  border-color: var(--color-accent);
+}
+.card-on:hover {
+  background: color-mix(in srgb, var(--site-accent) 18%, transparent);
+  border-color: var(--color-accent);
+}
+
+.rail-btn {
+  display: flex;
+  height: 40px;
+  width: 40px;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-lg);
+  color: var(--color-faint);
+  transition:
+    background-color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1),
+    color calc(160ms * var(--site-motion)) cubic-bezier(0.2, 0.7, 0.3, 1);
+}
+.rail-btn:hover {
+  background: color-mix(in srgb, var(--site-fg) 9%, transparent);
+  color: var(--color-ink);
+}
+.rail-btn-on,
+.rail-btn-on:hover {
+  background: color-mix(in srgb, var(--site-accent) 15%, transparent);
+  color: var(--color-accent);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--site-accent) 28%, transparent);
+  }
+
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in srgb, var(--site-fg) 18%, transparent) transparent;
+  }
+  .scroll-thin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb {
+    background: color-mix(in srgb, var(--site-fg) 16%, transparent);
+    background-clip: content-box;
+    border: 2px solid transparent;
+    border-radius: 99px;
+  }
+  .scroll-thin::-webkit-scrollbar-thumb:hover {
+    background-color: color-mix(in srgb, var(--site-fg) 30%, transparent);
+  }
+}
+
+@layer utilities {
+  /* 组件里用到的时长也吃同一个变量 */
+  .duration-150 {
+    transition-duration: calc(150ms * var(--site-motion));
+  }
+}
+
+/* 触屏按宽度算不准：窄窗口用鼠标也是同样挤的版式，一起给到 44px 命中区 */
+@media (pointer: coarse), (width < 780px) {
+  .tap {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .tap-tight {
+    min-height: 44px;
+  }
+  /* 色块在触屏上补成正方形，不然只有 24px 宽 */
+  .swatch {
+    min-width: 40px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  .ai-examples {
+    display: none;
+  }
+  .area-explanation {
+    flex-basis: auto;
+  }
+  [data-toolbar] {
+    flex-direction: row;
+    gap: 12px;
+  }
+  [data-share-status] {
+    max-width: 260px;
+  }
+  .toolbar-expanded {
+    display: none;
+  }
+  .toolbar-more {
+    display: block;
+  }
+}
+
+[data-stage-status] > :empty {
+  display: none;
+}
+
+.toolbar-more > .panel {
+  background: var(--site-surface);
+}
+
+@media (max-width: 779px), (orientation: landscape) and (max-height: 500px) {
+  .status-panel:has([data-room-index]) {
+    width: 100%;
+  }
+  .status-panel:has([data-room-index]) .area-explanation {
+    display: none;
+  }
+  .room-controls:has([data-room-index]) {
+    display: flex;
+    flex-basis: 100%;
+    min-width: 0;
+    align-items: center;
+    gap: 8px;
+  }
+  .room-index {
+    display: flex;
+    flex: 1 1 0;
+    padding-bottom: 0;
+    touch-action: pan-x;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-faint) transparent;
+  }
+  .room-label-passive,
+  .stage:has([data-room-index]) .room-label {
+    display: none;
+  }
+  [data-share-notice='false'] {
+    display: none;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 500px) {
+  header form.panel,
+  .status-panel,
+  [data-toolbar] > .panel {
+    padding-block: 2px;
+  }
+  .room-controls:has([data-room-index]) {
+    flex: 1 1 280px;
+  }
+}
+
+@media (max-width: 360px) {
+  .ai-examples {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
