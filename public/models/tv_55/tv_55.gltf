@@ -1,0 +1,793 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "house-decor runtime subset builder",
+    "extras": {
+      "source": "room-flat-tv-kit",
+      "selectedPrefix": "TV55"
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "tv_55",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 4, \"fallback_components\": 2, \"fallback_reasons\": {\"anisotropy\": 2}, \"strips\": 2}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "housing"
+      },
+      "mesh": 0,
+      "name": "TV55_Bezel"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "stand"
+      },
+      "mesh": 1,
+      "name": "TV55_FootBlade0"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_stacked_faces": "[[0, 9]]",
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "stand"
+      },
+      "mesh": 2,
+      "name": "TV55_FootBlade1"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 1, \"fallback_reasons\": {\"flipped\": 1}, \"strips\": 0}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "stand"
+      },
+      "mesh": 3,
+      "name": "TV55_FootPad0"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 1, \"fallback_reasons\": {\"flipped\": 1}, \"strips\": 0}",
+        "uv_strip_cuts": 0,
+        "uv_stacked_faces": "[[0, 61]]",
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "stand"
+      },
+      "mesh": 4,
+      "name": "TV55_FootPad1"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "housing"
+      },
+      "mesh": 5,
+      "name": "TV55_Panel"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "box",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 1, \"fallback_reasons\": {\"anisotropy\": 1}, \"strips\": 0}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "tv-55",
+        "uv_texel_density": 507,
+        "surface_id": "rear_tv55"
+      },
+      "mesh": 6,
+      "name": "TV55_RearHousing"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_piece": "tv-55",
+        "surface_id": "screen_picture"
+      },
+      "mesh": 7,
+      "name": "TV55_Screen"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "TV55_Bezel",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "indices": 0,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_FootBlade0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "indices": 4,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_FootBlade1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 11,
+            "NORMAL": 12,
+            "TEXCOORD_0": 13
+          },
+          "indices": 4,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_FootPad0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 14,
+            "NORMAL": 15,
+            "TEXCOORD_0": 16
+          },
+          "indices": 17,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_FootPad1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 18,
+            "NORMAL": 19,
+            "TEXCOORD_0": 20
+          },
+          "indices": 17,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_Panel",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 21,
+            "NORMAL": 22,
+            "TEXCOORD_0": 23
+          },
+          "indices": 1,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_RearHousing",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 24,
+            "NORMAL": 25,
+            "TEXCOORD_0": 26
+          },
+          "indices": 2,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "TV55_Screen",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 27,
+            "NORMAL": 28,
+            "TEXCOORD_0": 29
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 528,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 180,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5123,
+      "count": 132,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 84,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 320,
+      "max": [
+        1.8604999780654907,
+        0.7785000205039978,
+        0.04800000041723251
+      ],
+      "min": [
+        0.6294999718666077,
+        0.07150000333786011,
+        0.04399999976158142
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 320,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 320,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 48,
+      "max": [
+        0.7829999923706055,
+        0.09000000357627869,
+        0.03999999910593033
+      ],
+      "min": [
+        0.753000020980835,
+        0.012000000104308128,
+        0.026000000536441803
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 48,
+      "max": [
+        1.7369999885559082,
+        0.09000000357627869,
+        0.03999999910593033
+      ],
+      "min": [
+        1.7070000171661377,
+        0.012000000104308128,
+        0.026000000536441803
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 196,
+      "max": [
+        0.7929999828338623,
+        0.012000000104308128,
+        0.14300000667572021
+      ],
+      "min": [
+        0.7429999709129333,
+        0,
+        -0.07699999958276749
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5126,
+      "count": 196,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 16,
+      "componentType": 5126,
+      "count": 196,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 17,
+      "componentType": 5123,
+      "count": 468,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 18,
+      "componentType": 5126,
+      "count": 196,
+      "max": [
+        1.746999979019165,
+        0.012000000104308128,
+        0.14300000667572021
+      ],
+      "min": [
+        1.6970000267028809,
+        0,
+        -0.07699999958276749
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 19,
+      "componentType": 5126,
+      "count": 196,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 20,
+      "componentType": 5126,
+      "count": 196,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 21,
+      "componentType": 5126,
+      "count": 112,
+      "max": [
+        1.8619999885559082,
+        0.7799999713897705,
+        0.04500000178813934
+      ],
+      "min": [
+        0.628000020980835,
+        0.07000000029802322,
+        0.020999999716877937
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 22,
+      "componentType": 5126,
+      "count": 112,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 23,
+      "componentType": 5126,
+      "count": 112,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 24,
+      "componentType": 5126,
+      "count": 80,
+      "max": [
+        1.7020000219345093,
+        0.46050000190734863,
+        0.023000000044703484
+      ],
+      "min": [
+        0.7879999876022339,
+        0.10000000149011612,
+        -0.01899999938905239
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 25,
+      "componentType": 5126,
+      "count": 80,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 26,
+      "componentType": 5126,
+      "count": 80,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 27,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.8540000915527344,
+        0.7720000147819519,
+        0.04649999737739563
+      ],
+      "min": [
+        0.6359999775886536,
+        0.08700001239776611,
+        0.04450000077486038
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 28,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 29,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1056,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1056,
+      "byteLength": 360,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1416,
+      "byteLength": 264,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1680,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1752,
+      "byteLength": 168,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1920,
+      "byteLength": 3840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5760,
+      "byteLength": 3840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9600,
+      "byteLength": 2560,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12160,
+      "byteLength": 576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12736,
+      "byteLength": 576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13312,
+      "byteLength": 384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13696,
+      "byteLength": 576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14272,
+      "byteLength": 576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14848,
+      "byteLength": 384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15232,
+      "byteLength": 2352,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17584,
+      "byteLength": 2352,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19936,
+      "byteLength": 1568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21504,
+      "byteLength": 936,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22440,
+      "byteLength": 2352,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24792,
+      "byteLength": 2352,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 27144,
+      "byteLength": 1568,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28712,
+      "byteLength": 1344,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30056,
+      "byteLength": 1344,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31400,
+      "byteLength": 896,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32296,
+      "byteLength": 960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 33256,
+      "byteLength": 960,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34216,
+      "byteLength": 640,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34856,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 35144,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 35432,
+      "byteLength": 192,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "tv_55.bin",
+      "byteLength": 35624
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "emissiveFactor": [
+        0.3499999940395355,
+        0.3499999940395355,
+        0.3499999940395355
+      ],
+      "emissiveTexture": {
+        "index": 0
+      },
+      "extras": {
+        "default_image": "room-flat-tv-screen-default.png",
+        "surface_id": "screen_picture",
+        "render_class": "special",
+        "artwork_template": "room-flat-tv-screen-template.png",
+        "artwork_size_m": "TV32: .708x.398; TV43: .952x.535; TV55: 1.218x.685",
+        "artwork_orientation": "Viewed from -Y: +X right, +Z up; teal lower left, warm upper right"
+      },
+      "name": "MAT_RFT_Screen",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.2199999988079071
+      }
+    },
+    {
+      "doubleSided": true,
+      "extras": {
+        "render_class": "opaque",
+        "texture_set": "room-flat-tv-kit_tv-55"
+      },
+      "name": "MAT_RFT_Baked_tv-55",
+      "occlusionTexture": {
+        "index": 2
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 3
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    },
+    {
+      "source": 2,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "tv_55_0.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-flat-tv-screen-default"
+    },
+    {
+      "uri": "tv_55_1.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-flat-tv-kit_tv-55_AO-room-flat-tv-kit_tv-55_Roughness-room-flat-tv-kit_tv-55_Metallic"
+    },
+    {
+      "uri": "tv_55_2.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-flat-tv-kit_tv-55_BaseColor"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ]
+}

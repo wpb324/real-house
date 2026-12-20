@@ -1,0 +1,1227 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "house-decor runtime subset builder",
+    "extras": {
+      "source": "room-washstand-kit",
+      "selectedPrefix": "VAN"
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "vanity",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet"
+      },
+      "mesh": 0,
+      "name": "VAN_BodyBack"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet"
+      },
+      "mesh": 1,
+      "name": "VAN_BodyFloor"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet"
+      },
+      "mesh": 2,
+      "name": "VAN_BodySideL"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet"
+      },
+      "mesh": 3,
+      "name": "VAN_BodySideR"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet"
+      },
+      "mesh": 4,
+      "name": "VAN_BodyTop"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "organic",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "counter"
+      },
+      "mesh": 5,
+      "name": "VAN_Counter"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 2, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 2}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet",
+        "flap_hinge_axis": "local Z; origin on hinge line at the hinge edge bottom (lid: rear hinge)",
+        "flap_closed_deg": 0.0,
+        "flap_open_deg": -90.0,
+        "flap_open_direction_from_above": "clockwise",
+        "flap_note": "Rest pose closed. Outer hinge; bar pull travels with this leaf; front is -Y.",
+        "moving_part_members": "W90_Door0,W90_DoorBar0"
+      },
+      "mesh": 6,
+      "name": "VAN_Door0",
+      "translation": [
+        0.828000009059906,
+        0.07400000095367432,
+        0.2680000066757202
+      ]
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 2, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 2}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "cabinet",
+        "flap_hinge_axis": "local Z; origin on hinge line at the hinge edge bottom (lid: rear hinge)",
+        "flap_closed_deg": 0.0,
+        "flap_open_deg": 90.0,
+        "flap_open_direction_from_above": "counter-clockwise",
+        "flap_note": "Rest pose closed. Outer hinge; bar pull travels with this leaf; front is -Y.",
+        "moving_part_members": "W90_Door1,W90_DoorBar1"
+      },
+      "mesh": 7,
+      "name": "VAN_Door1",
+      "translation": [
+        1.722000002861023,
+        0.07400000095367432,
+        0.2680000066757202
+      ]
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "column",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "drain"
+      },
+      "mesh": 8,
+      "name": "VAN_Drain"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "drain"
+      },
+      "mesh": 9,
+      "name": "VAN_Overflow"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "plinth"
+      },
+      "mesh": 10,
+      "name": "VAN_Plinth"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "column",
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "stainless"
+      },
+      "mesh": 11,
+      "name": "VAN_TapBody"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "tube",
+        "uv_tube_sides": 16,
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "stainless"
+      },
+      "mesh": 12,
+      "name": "VAN_TapLever"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_kind": "tube",
+        "uv_tube_sides": 16,
+        "uv_strip_cuts": 0,
+        "uv_piece": "washstand-900",
+        "uv_texel_density": 466,
+        "surface_id": "stainless"
+      },
+      "mesh": 13,
+      "name": "VAN_TapSpout"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "W90_BodyBack",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 5,
+            "NORMAL": 6,
+            "TEXCOORD_0": 7
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_BodyFloor",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_BodySideL",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 11,
+            "NORMAL": 12,
+            "TEXCOORD_0": 13
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_BodySideR",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 14,
+            "NORMAL": 15,
+            "TEXCOORD_0": 16
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_BodyTop",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 17,
+            "NORMAL": 18,
+            "TEXCOORD_0": 19
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_Counter",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 20,
+            "NORMAL": 21,
+            "TEXCOORD_0": 22
+          },
+          "indices": 23,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_Door.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 24,
+            "NORMAL": 25,
+            "TEXCOORD_0": 26
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_Door.002",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 27,
+            "NORMAL": 28,
+            "TEXCOORD_0": 29
+          },
+          "indices": 1,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_Drain",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 30,
+            "NORMAL": 31,
+            "TEXCOORD_0": 32
+          },
+          "indices": 2,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_Overflow",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 33,
+            "NORMAL": 34,
+            "TEXCOORD_0": 35
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_Plinth",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 36,
+            "NORMAL": 37,
+            "TEXCOORD_0": 38
+          },
+          "indices": 0,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_TapBody",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 39,
+            "NORMAL": 40,
+            "TEXCOORD_0": 41
+          },
+          "indices": 42,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_TapLever",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 43,
+            "NORMAL": 44,
+            "TEXCOORD_0": 45
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "W90_TapSpout",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 46,
+            "NORMAL": 47,
+            "TEXCOORD_0": 48
+          },
+          "indices": 4,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5123,
+      "count": 408,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5123,
+      "count": 180,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 180,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5123,
+      "count": 372,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.7070000171661377,
+        0.6200000047683716,
+        -0.23199999332427979
+      ],
+      "min": [
+        0.8429999351501465,
+        0.06999999284744263,
+        -0.25
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.7070000171661377,
+        0.08799999952316284,
+        0.24699999392032623
+      ],
+      "min": [
+        0.8429999351501465,
+        0.07000000774860382,
+        -0.23200000822544098
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        0.8429999947547913,
+        0.6200000047683716,
+        0.25
+      ],
+      "min": [
+        0.824999988079071,
+        0.06999999284744263,
+        -0.25
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.7249999046325684,
+        0.6200000047683716,
+        0.25
+      ],
+      "min": [
+        1.7070000171661377,
+        0.06999999284744263,
+        -0.25
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 16,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 17,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.7070000171661377,
+        0.6200000047683716,
+        0.24699999392032623
+      ],
+      "min": [
+        0.8429999351501465,
+        0.6019999980926514,
+        -0.23200000822544098
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 18,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 19,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 20,
+      "componentType": 5126,
+      "count": 309,
+      "max": [
+        1.725000023841858,
+        0.800000011920929,
+        0.2800000011920929
+      ],
+      "min": [
+        0.824999988079071,
+        0.6200000047683716,
+        -0.25
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 21,
+      "componentType": 5126,
+      "count": 309,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 22,
+      "componentType": 5126,
+      "count": 309,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 23,
+      "componentType": 5123,
+      "count": 1068,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 24,
+      "componentType": 5126,
+      "count": 154,
+      "max": [
+        0.4454999566078186,
+        0.5410000085830688,
+        0.03697332739830017
+      ],
+      "min": [
+        0,
+        0,
+        -0.018000006675720215
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 25,
+      "componentType": 5126,
+      "count": 154,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 26,
+      "componentType": 5126,
+      "count": 154,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 27,
+      "componentType": 5126,
+      "count": 154,
+      "max": [
+        0,
+        0.5410000085830688,
+        0.03697332739830017
+      ],
+      "min": [
+        -0.44549989700317383,
+        0,
+        -0.018000006675720215
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 28,
+      "componentType": 5126,
+      "count": 154,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 29,
+      "componentType": 5126,
+      "count": 154,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 30,
+      "componentType": 5126,
+      "count": 66,
+      "max": [
+        1.2969999313354492,
+        0.6430000066757202,
+        0.07699999958276749
+      ],
+      "min": [
+        1.253000020980835,
+        0.6390000581741333,
+        0.032999999821186066
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 31,
+      "componentType": 5126,
+      "count": 66,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 32,
+      "componentType": 5126,
+      "count": 66,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 33,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.2899999618530273,
+        0.7719999551773071,
+        -0.09757758677005768
+      ],
+      "min": [
+        1.2599999904632568,
+        0.7599999904632568,
+        -0.125
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 34,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 35,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 36,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        1.7149999141693115,
+        0.07000000029802322,
+        0.19999998807907104
+      ],
+      "min": [
+        0.8349999785423279,
+        0,
+        -0.25
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 37,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 38,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 39,
+      "componentType": 5126,
+      "count": 136,
+      "max": [
+        1.3029999732971191,
+        0.9350000023841858,
+        -0.12700000405311584
+      ],
+      "min": [
+        1.246999979019165,
+        0.7979999780654907,
+        -0.18299999833106995
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 40,
+      "componentType": 5126,
+      "count": 136,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 41,
+      "componentType": 5126,
+      "count": 136,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 42,
+      "componentType": 5123,
+      "count": 378,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 43,
+      "componentType": 5126,
+      "count": 66,
+      "max": [
+        1.2829999923706055,
+        0.9558236002922058,
+        -0.08292943984270096
+      ],
+      "min": [
+        1.2669999599456787,
+        0.9202725887298584,
+        -0.16207055747509003
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 44,
+      "componentType": 5126,
+      "count": 66,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 45,
+      "componentType": 5126,
+      "count": 66,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 46,
+      "componentType": 5126,
+      "count": 107,
+      "max": [
+        1.2860000133514404,
+        0.8809999823570251,
+        0.014152562245726585
+      ],
+      "min": [
+        1.2639999389648438,
+        0.8338983058929443,
+        -0.15000000596046448
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 47,
+      "componentType": 5126,
+      "count": 107,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 48,
+      "componentType": 5126,
+      "count": 107,
+      "type": "VEC2"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 72,
+      "byteLength": 816,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 888,
+      "byteLength": 360,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1248,
+      "byteLength": 360,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1608,
+      "byteLength": 744,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2352,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2640,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 2928,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3120,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3408,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3696,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3888,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4176,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4464,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4656,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4944,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5232,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5424,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5712,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6000,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6192,
+      "byteLength": 3708,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9900,
+      "byteLength": 3708,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13608,
+      "byteLength": 2472,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 16080,
+      "byteLength": 2136,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18216,
+      "byteLength": 1848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20064,
+      "byteLength": 1848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21912,
+      "byteLength": 1232,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23144,
+      "byteLength": 1848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24992,
+      "byteLength": 1848,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 26840,
+      "byteLength": 1232,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28072,
+      "byteLength": 792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 28864,
+      "byteLength": 792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29656,
+      "byteLength": 528,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30184,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30472,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30760,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30952,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31240,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31528,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 31720,
+      "byteLength": 1632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 33352,
+      "byteLength": 1632,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 34984,
+      "byteLength": 1088,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36072,
+      "byteLength": 756,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36828,
+      "byteLength": 792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 37620,
+      "byteLength": 792,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 38412,
+      "byteLength": 528,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 38940,
+      "byteLength": 1284,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 40224,
+      "byteLength": 1284,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41508,
+      "byteLength": 856,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "vanity.bin",
+      "byteLength": 42364
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "extras": {
+        "render_class": "opaque",
+        "texture_set": "room-washstand-kit_washstand-900"
+      },
+      "name": "MAT_RoomWash_Baked_washstand-900",
+      "occlusionTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "vanity_0.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-washstand-kit_washstand-900_AO-room-washstand-kit_washstand-900_Roughness-room-washstand-kit_washstand-900_Metallic"
+    },
+    {
+      "uri": "vanity_1.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-washstand-kit_washstand-900_BaseColor"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ]
+}
