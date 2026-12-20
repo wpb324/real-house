@@ -1,0 +1,100 @@
+{
+  "license": "CC0-1.0",
+  "licenseUrl": "https://polyhaven.com/license",
+  "provider": "Poly Haven",
+  "retrievedOn": "2026-11-24",
+  "resolution": "1k",
+  "channels": {
+    "diffuse": "diffuse",
+    "nor_gl": "nor_gl",
+    "rough": "rough"
+  },
+  "pathTemplate": "<id>/<id>_<channel>_1k.jpg",
+  "assets": [
+    {
+      "id": "beige_wall_001",
+      "name": "Beige Wall 001",
+      "api": "https://api.polyhaven.com/files/beige_wall_001",
+      "directory": "beige_wall_001"
+    },
+    {
+      "id": "plastered_wall_02",
+      "name": "Plastered Wall 02",
+      "api": "https://api.polyhaven.com/files/plastered_wall_02",
+      "directory": "plastered_wall_02"
+    },
+    {
+      "id": "concrete_wall_005",
+      "name": "Concrete Wall 005",
+      "api": "https://api.polyhaven.com/files/concrete_wall_005",
+      "directory": "concrete_wall_005"
+    },
+    {
+      "id": "wood_floor",
+      "name": "Wood Floor",
+      "api": "https://api.polyhaven.com/files/wood_floor",
+      "directory": "wood_floor"
+    },
+    {
+      "id": "terrazzo_tiles",
+      "name": "Terrazzo Tiles",
+      "api": "https://api.polyhaven.com/files/terrazzo_tiles",
+      "directory": "terrazzo_tiles"
+    },
+    {
+      "id": "floor_tiles_08",
+      "name": "Floor Tiles 08",
+      "api": "https://api.polyhaven.com/files/floor_tiles_08",
+      "directory": "floor_tiles_08"
+    },
+    {
+      "id": "marble_tiles",
+      "name": "Marble Tiles",
+      "api": "https://api.polyhaven.com/files/marble_tiles",
+      "directory": "marble_tiles"
+    },
+    {
+      "id": "white_oak_veneer",
+      "name": "White Oak Veneer",
+      "api": "https://api.polyhaven.com/files/white_oak_veneer",
+      "directory": "white_oak_veneer"
+    },
+    {
+      "id": "black_walnut_veneer_01",
+      "name": "Black Walnut Veneer 01",
+      "api": "https://api.polyhaven.com/files/black_walnut_veneer_01",
+      "directory": "black_walnut_veneer_01"
+    },
+    {
+      "id": "ash_veneer",
+      "name": "Ash Veneer",
+      "api": "https://api.polyhaven.com/files/ash_veneer",
+      "directory": "ash_veneer"
+    },
+    {
+      "id": "wool_boucle",
+      "name": "Wool Boucle",
+      "api": "https://api.polyhaven.com/files/wool_boucle",
+      "directory": "wool_boucle"
+    },
+    {
+      "id": "knitted_fleece",
+      "name": "Knitted Fleece",
+      "api": "https://api.polyhaven.com/files/knitted_fleece",
+      "directory": "knitted_fleece"
+    },
+    {
+      "id": "fabric_leather_01",
+      "name": "Fabric Leather 01",
+      "api": "https://api.polyhaven.com/files/fabric_leather_01",
+      "directory": "fabric_leather_01"
+    },
+    {
+      "id": "metal_plate",
+      "name": "Metal Plate",
+      "api": "https://api.polyhaven.com/files/metal_plate",
+      "directory": "metal_plate"
+    }
+  ],
+  "modifications": "Original 1K JPG files are redistributed unchanged. Layer 1 maps wall/floor presets through src/data/surfacePresets.ts photoTexture; layer 2 maps procedural furniture material roles at render time. floor_tiles_08 and marble_tiles are downloaded but not yet mapped. Runtime loading does not request assets from Poly Haven."
+}
