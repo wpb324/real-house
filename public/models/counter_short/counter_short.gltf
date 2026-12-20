@@ -1,0 +1,829 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "house-decor runtime subset builder",
+    "extras": {
+      "source": "room-kitchen-unit-kit",
+      "selectedPrefix": "CTS"
+    }
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "name": "counter_short",
+      "nodes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 1, \"fallback_reasons\": {\"anisotropy\": 1}, \"strips\": 0}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "carcass"
+      },
+      "mesh": 0,
+      "name": "CTS_KC_Carcass"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "door",
+        "flap_hinge_axis": "local Z; origin on hinge line at the hinge edge bottom (lid: rear hinge)",
+        "flap_closed_deg": 0.0,
+        "flap_open_deg": -90.0,
+        "flap_open_direction_from_above": "clockwise",
+        "flap_note": "Rest pose closed. Outer hinge swings front (-Y); pull is joined to this door.",
+        "moving_part_members": "KC_Door,KC_DoorHandle"
+      },
+      "mesh": 1,
+      "name": "CTS_KC_Door",
+      "translation": [
+        -1.2734999656677246,
+        0.101500004529953,
+        0.3050000071525574
+      ]
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "door",
+        "slide_axis": "local Y",
+        "slide_open_m": -0.4,
+        "slide_note": "Rest pose closed. Pull front (-Y), about two thirds cabinet depth; grill pulls out as one tray front with its window.",
+        "moving_part_members": "KC_Drawer,KC_DrawerHandle,KC_Drawer_BoxBack,KC_Drawer_BoxBottom,KC_Drawer_BoxSide0,KC_Drawer_BoxSide1"
+      },
+      "mesh": 2,
+      "name": "CTS_KC_Drawer",
+      "translation": [
+        -0.9750000238418579,
+        0.6514999866485596,
+        0.3050000071525574
+      ]
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "carcass"
+      },
+      "mesh": 3,
+      "name": "CTS_KC_DrawerShelf"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "carcass"
+      },
+      "mesh": 4,
+      "name": "CTS_KC_InnerShelf"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "plinth"
+      },
+      "mesh": 5,
+      "name": "CTS_KC_Plinth"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "carcass"
+      },
+      "mesh": 6,
+      "name": "CTS_KC_Runner0"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "carcass"
+      },
+      "mesh": 7,
+      "name": "CTS_KC_Runner1"
+    },
+    {
+      "extras": {
+        "stage": "gate_4_texture",
+        "authored_by": "claude-opus-5-5",
+        "uv_box_strip": "{\"components\": 1, \"fallback_components\": 0, \"fallback_reasons\": {}, \"strips\": 1}",
+        "uv_strip_cuts": 0,
+        "uv_piece": "counter",
+        "uv_texel_density": 512,
+        "surface_id": "steel"
+      },
+      "mesh": 8,
+      "name": "CTS_KC_Worktop"
+    }
+  ],
+  "meshes": [
+    {
+      "name": "KC_Carcass",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_Door",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_Drawer",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 8,
+            "NORMAL": 9,
+            "TEXCOORD_0": 10
+          },
+          "indices": 11,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_DrawerShelf",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 12,
+            "NORMAL": 13,
+            "TEXCOORD_0": 14
+          },
+          "indices": 15,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_InnerShelf",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 16,
+            "NORMAL": 17,
+            "TEXCOORD_0": 18
+          },
+          "indices": 15,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_Plinth",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 19,
+            "NORMAL": 20,
+            "TEXCOORD_0": 21
+          },
+          "indices": 15,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_Runner0",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 22,
+            "NORMAL": 23,
+            "TEXCOORD_0": 24
+          },
+          "indices": 15,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_Runner1",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 25,
+            "NORMAL": 26,
+            "TEXCOORD_0": 27
+          },
+          "indices": 15,
+          "material": 0
+        }
+      ]
+    },
+    {
+      "name": "KC_Worktop",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 28,
+            "NORMAL": 29,
+            "TEXCOORD_0": 30
+          },
+          "indices": 31,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 48,
+      "max": [
+        -0.675000011920929,
+        0.8149999976158142,
+        0.2849999964237213
+      ],
+      "min": [
+        -1.2750000953674316,
+        0.10000002384185791,
+        -0.32500001788139343
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 48,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5123,
+      "count": 84,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 190,
+      "max": [
+        0.5969999432563782,
+        0.5469999313354492,
+        0.03100001811981201
+      ],
+      "min": [
+        0,
+        0,
+        -0.021000027656555176
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 190,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 190,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5123,
+      "count": 480,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 8,
+      "componentType": 5126,
+      "count": 286,
+      "max": [
+        0.2985000014305115,
+        0.16200006008148193,
+        0.03100001811981201
+      ],
+      "min": [
+        -0.2984999418258667,
+        0,
+        -0.4700000286102295
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 9,
+      "componentType": 5126,
+      "count": 286,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 10,
+      "componentType": 5126,
+      "count": 286,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 11,
+      "componentType": 5123,
+      "count": 624,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 12,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        -0.690000057220459,
+        0.6499999761581421,
+        0.25699999928474426
+      ],
+      "min": [
+        -1.2599999904632568,
+        0.6380000114440918,
+        -0.3099999725818634
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 13,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 14,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 15,
+      "componentType": 5123,
+      "count": 36,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 16,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        -0.690000057220459,
+        0.37700000405311584,
+        0.25699999928474426
+      ],
+      "min": [
+        -1.2599999904632568,
+        0.3649999797344208,
+        -0.3099999725818634
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 17,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 18,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 19,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        -0.675000011920929,
+        0.10000000149011612,
+        0.26499998569488525
+      ],
+      "min": [
+        -1.2750000953674316,
+        0,
+        -0.32499998807907104
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 20,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 21,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 22,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        -1.241499900817871,
+        0.6685000061988831,
+        0.2809999883174896
+      ],
+      "min": [
+        -1.2634999752044678,
+        0.6654999852180481,
+        -0.28999999165534973
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 23,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 24,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 25,
+      "componentType": 5126,
+      "count": 24,
+      "max": [
+        -0.686500072479248,
+        0.6685000061988831,
+        0.2809999883174896
+      ],
+      "min": [
+        -0.7085000276565552,
+        0.6654999852180481,
+        -0.28999999165534973
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 26,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 27,
+      "componentType": 5126,
+      "count": 24,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 28,
+      "componentType": 5126,
+      "count": 70,
+      "max": [
+        -0.675000011920929,
+        0.89000004529953,
+        0.32500001788139343
+      ],
+      "min": [
+        -1.2750000953674316,
+        0.8100000023841858,
+        -0.32499998807907104
+      ],
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 29,
+      "componentType": 5126,
+      "count": 70,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 30,
+      "componentType": 5126,
+      "count": 70,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 31,
+      "componentType": 5123,
+      "count": 108,
+      "type": "SCALAR"
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 576,
+      "byteLength": 576,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1152,
+      "byteLength": 384,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1536,
+      "byteLength": 168,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1704,
+      "byteLength": 2280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 3984,
+      "byteLength": 2280,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6264,
+      "byteLength": 1520,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7784,
+      "byteLength": 960,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 8744,
+      "byteLength": 3432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12176,
+      "byteLength": 3432,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 15608,
+      "byteLength": 2288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 17896,
+      "byteLength": 1248,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19144,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19432,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19720,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19912,
+      "byteLength": 72,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 19984,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20272,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20560,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 20752,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21040,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21328,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21520,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21808,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22096,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22288,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22576,
+      "byteLength": 288,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 22864,
+      "byteLength": 192,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23056,
+      "byteLength": 840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 23896,
+      "byteLength": 840,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 24736,
+      "byteLength": 560,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 25296,
+      "byteLength": 216,
+      "target": 34963
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "counter_short.bin",
+      "byteLength": 25512
+    }
+  ],
+  "materials": [
+    {
+      "doubleSided": true,
+      "extras": {
+        "render_class": "opaque",
+        "texture_set": "room-kitchen-unit-kit_counter"
+      },
+      "name": "MAT_RKU_Baked_counter",
+      "occlusionTexture": {
+        "index": 0
+      },
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 1
+        },
+        "metallicRoughnessTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    },
+    {
+      "source": 1,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "uri": "../counter_kit/counter_kit_0.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-kitchen-unit-kit_counter_AO-room-kitchen-unit-kit_counter_Roughness-room-kitchen-unit-kit_counter_Metallic"
+    },
+    {
+      "uri": "../counter_kit/counter_kit_1.jpg",
+      "mimeType": "image/jpeg",
+      "name": "room-kitchen-unit-kit_counter_BaseColor"
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 33071,
+      "wrapT": 33071
+    }
+  ]
+}
